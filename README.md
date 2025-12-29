@@ -150,20 +150,4 @@ app.UseSession();
 **Beginner → Intermediate**
 
 ---
-## 🚀 Future Enhancements
-
-This project can be extended with additional real-world features such as:
-
-- 🔁 Forgot Password functionality (Email-based reset link)
-- 🔢 OTP-based Login & Verification
-- 🔐 Role-based Authorization (Admin / User)
-- 🌐 Google Login using OAuth 2.0
-- 📧 Email Notifications (SMTP integration)
-- 🔒 JWT Authentication (for APIs)
-- 📊 Pagination & Search for Products
-- 🧾 Audit Logs (CreatedBy, UpdatedBy)
-- 🛡 Global Exception Handling
-- 🚀 Deployment on Azure / AWS
-
----
 
