@@ -1,0 +1,56 @@
+﻿@model AdminDashboard_UI.Models.Products
+
+
+@{
+    ViewData["Title"] = "Edit Product";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Edit Product</h1>
+</div>
+
+<form asp-controller="Product" asp-action="EditProductItem" method="post">
+
+    <div class="mb-3">
+        <label for="productname" class="form-label">Product Name</label>
+        <input type="text"
+               value="@Model.ProductName"
+               name="productname"
+               class="form-control"
+               id="productname"
+               placeholder="Enter product name" />
+    </div>
+
+    <div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+        <input type="text"
+               value="@Model.Description"
+               name="description"
+               class="form-control"
+               id="description"
+               placeholder="Enter product description" />
+    </div>
+
+    <div class="mb-3">
+        <label for="price" class="form-label">Price</label>
+        <input type="number"
+               value="@Model.Price"
+               name="price"
+               class="form-control"
+               id="price"
+               placeholder="Enter product price" />
+    </div>
+
+    <div class="mb-3">
+        <label for="color" class="form-label">Color</label>
+        <input type="text"
+               value="@Model.Color"
+               name="color"
+               class="form-control"
+               id="color"
+               placeholder="Enter product color" />
+    </div>
+
+    <input type="hidden" name="productid" value="@Model.ProductId" />
+    <button type="submit" class="btn btn-primary">Edit Product</button>
+</form>

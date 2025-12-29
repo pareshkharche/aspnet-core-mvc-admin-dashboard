@@ -1,0 +1,65 @@
+﻿@model AdminDashboard_UI.ViewModels.LoginUserVM
+@* 
+CHANGE 1:
+We bind this page to LoginUserVM
+So ASP.NET knows which properties to use (Username, Password)
+*@
+
+@{
+    ViewData["Title"] = "Login Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Paresh Welcome</h1>
+</div>
+
+<div>
+    <form asp-controller="Home" asp-action="Login" method="post">
+        @*
+        CHANGE 2:
+        asp-controller + asp-action
+        This submits the form to:
+        POST HomeController → Login()
+        *@
+
+        <!-- USERNAME -->
+        <div class="mb-3">
+            <label asp-for="Username" class="form-label"></label>
+            @*
+            CHANGE 3:
+            asp-for automatically:
+            - matches ViewModel property
+            - generates correct name & id
+            *@
+
+            <input asp-for="Username" class="form-control" />
+
+            @*
+            CHANGE 4:
+            Validation message (Required, Length etc.)
+            *@
+            <span asp-validation-for="Username" class="text-danger"></span>
+        </div>
+
+        <!-- PASSWORD -->
+        <div class="mb-3">
+            <label asp-for="Password" class="form-label"></label>
+
+            <input asp-for="Password" class="form-control" />
+
+            <span asp-validation-for="Password" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Login</button>
+    </form>
+</div>
+
+@* 
+CHANGE 5 (IMPORTANT):
+Enable client-side validation
+This uses jQuery validation automatically
+*@
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

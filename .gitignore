@@ -1,0 +1,32 @@
+﻿# ================================
+# Build results
+# ================================
+bin/
+obj/
+
+# ================================
+# Visual Studio files
+# ================================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ================================
+# ASP.NET Core configuration
+# ================================
+appsettings.json
+appsettings.Development.json
+appsettings.Production.json
+
+# ================================
+# Logs
+# ================================
+*.log
+
+# ================================
+# OS files
+# ================================
+.DS_Store
+Thumbs.db
